@@ -12,7 +12,7 @@ Prototipo de consola en Java para administrar material bibliográfico (libros y 
 
 ## Video
 
-- **Enlace del video:** *(https://youtu.be/C3DVUet_AWc)*
+- **Enlace del video:** *(https://youtu.be/wBoXstiSr1Q)*
 
 ## Requisitos
 
